@@ -1,3 +1,5 @@
 pandas
 openpyxl
 scikit-learn
+kmodes
+matplotlib
