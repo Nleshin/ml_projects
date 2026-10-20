@@ -1,0 +1,34 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="yuB6wLEi76vIr93n9p4u">
+    <mxGraphModel dx="2054" dy="1249" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wc3gx4Z0II3mlMROUtVe-6" edge="1" parent="1" source="wc3gx4Z0II3mlMROUtVe-2" style="edgeStyle=orthogonalEdgeStyle;curved=1;curveGeometry=1;html=1;entryX=0.5;entryY=0.008;entryDx=0;entryDy=0;endArrow=classic;endFill=1;entryPerimeter=0;" target="wc3gx4Z0II3mlMROUtVe-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wc3gx4Z0II3mlMROUtVe-2" parent="1" style="shape=mxgraph.mockup.containers.marginRect;rectMarginTop=10;strokeColor=#666666;strokeWidth=1;dashed=0;rounded=1;arcSize=5;recursiveResize=0;html=1;whiteSpace=wrap;" value="ML Roadmap" vertex="1">
+          <mxGeometry height="200" width="150" x="350" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="wc3gx4Z0II3mlMROUtVe-3" parent="wc3gx4Z0II3mlMROUtVe-2" style="shape=rect;strokeColor=none;fillColor=#008cff;strokeWidth=1;dashed=0;rounded=1;arcSize=20;fontColor=#ffffff;fontSize=17;spacing=2;spacingTop=-2;align=left;autosize=1;spacingLeft=4;resizeWidth=0;resizeHeight=0;perimeter=none;html=1;whiteSpace=wrap;" value="ML" vertex="1">
+          <mxGeometry height="30" width="50" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="wc3gx4Z0II3mlMROUtVe-4" parent="1" style="shape=mxgraph.mockup.containers.marginRect;rectMarginTop=10;strokeColor=#666666;strokeWidth=1;dashed=0;rounded=1;arcSize=5;recursiveResize=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="480" width="600" x="610" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="wc3gx4Z0II3mlMROUtVe-5" parent="wc3gx4Z0II3mlMROUtVe-4" style="shape=rect;strokeColor=none;fillColor=#008cff;strokeWidth=1;dashed=0;rounded=1;arcSize=20;fontColor=#ffffff;fontSize=17;spacing=2;spacingTop=-2;align=left;autosize=1;spacingLeft=4;resizeWidth=0;resizeHeight=0;perimeter=none;html=1;whiteSpace=wrap;" value="Dimensionality reduction" vertex="1">
+          <mxGeometry height="30" width="210" as="geometry" />
+        </mxCell>
+        <mxCell id="wc3gx4Z0II3mlMROUtVe-7" parent="wc3gx4Z0II3mlMROUtVe-4" style="shape=mxgraph.mockup.containers.marginRect;rectMarginTop=10;strokeColor=#666666;strokeWidth=1;dashed=0;rounded=1;arcSize=5;recursiveResize=0;html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="200" width="580" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="wc3gx4Z0II3mlMROUtVe-8" parent="wc3gx4Z0II3mlMROUtVe-7" style="shape=rect;strokeColor=none;fillColor=#008cff;strokeWidth=1;dashed=0;rounded=1;arcSize=20;fontColor=#ffffff;fontSize=17;spacing=2;spacingTop=-2;align=left;autosize=1;spacingLeft=4;resizeWidth=0;resizeHeight=0;perimeter=none;html=1;whiteSpace=wrap;" value="PCA" vertex="1">
+          <mxGeometry height="30" width="60" x="5" as="geometry" />
+        </mxCell>
+        <mxCell id="wc3gx4Z0II3mlMROUtVe-9" parent="wc3gx4Z0II3mlMROUtVe-7" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" value="&lt;ul&gt;&lt;li&gt;Principal Component Analysis (PCA) — Step-by-step&lt;/li&gt;&lt;li&gt;1. Standardize the data using StandardScaler (if appropriate).&lt;/li&gt;&lt;li&gt;2. Compute the covariance matrix to measure variances and relationships between features.&lt;/li&gt;&lt;li&gt;3. Calculate eigenvectors and their corresponding eigenvalues from the covariance matrix.&lt;/li&gt;&lt;li&gt;4. Sort eigenvectors by their corresponding eigenvalues in descending order.&lt;/li&gt;&lt;li&gt;5. Select the top k eigenvectors based on the amount of explained variance.&lt;/li&gt;&lt;li&gt;6. Construct the projection matrix W, where each selected eigenvector represents one column.&lt;/li&gt;&lt;li&gt;7. Multiply the standardized data matrix by W to project the data onto the new subspace.&lt;/li&gt;&lt;li&gt;8. Use the resulting principal components as new features for further analysis or modeling.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="160" width="600" x="-20" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
