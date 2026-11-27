@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LC_loans_granting_model_dataset
+*LC_loans_granting_model_dataset.csv
